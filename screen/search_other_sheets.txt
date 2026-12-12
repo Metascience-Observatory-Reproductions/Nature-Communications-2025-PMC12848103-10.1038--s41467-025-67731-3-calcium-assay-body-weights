@@ -1,0 +1,16 @@
+1. 88278 windows of 9 cells (non-integer, 7+ distinct, fine precision) in 95 sheets, against 9 seeds x 200 draw offsets
+   Figure 2b: seed 42: 6 matching windows
+   Figure 2b: seed 123: 6 matching windows
+   Figure 2b: seed 556: 6 matching windows
+   Figure 2b: seed 789: 7 matching windows
+   Figure 2b: seed 888: 6 matching windows
+   Figure 2b: seed 2025: 7 matching windows
+   Figure 2b: seed 2026: 3 matching windows
+   Figure 2b: seed 4321: 5 matching windows
+   Figure 2b: seed 5555: 5 matching windows
+   Suppl Figure 12a: seed 2026: 1 matching windows
+   matching windows outside sheet 'Figure 2b': 1
+     Suppl Figure 12a row 2 from cell 24: seed 2026, draws 3-11
+   seed 425: 2 of the 18 values found
+   seed 4977: 2 of the 18 values found
+2. 18 unexplained Pre weights vs seeds 0-10000 (200 draws each, 19.17805 + 6.99146 z, 4 decimals): number of seeds containing k of them: {1: 184, 2: 2}
